@@ -6,12 +6,12 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://thedodsonhometeam.com/about.html</loc>
+    <loc>https://thedodsonhometeam.com/about</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://thedodsonhometeam.com/contact.html</loc>
+    <loc>https://thedodsonhometeam.com/contact</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -21,7 +21,32 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://thedodsonhometeam.com/communities/buford.html</loc>
+    <loc>https://thedodsonhometeam.com/communities/buford</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://thedodsonhometeam.com/communities/suwanee</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://thedodsonhometeam.com/communities/sugar-hill</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://thedodsonhometeam.com/communities/flowery-branch</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://thedodsonhometeam.com/communities/cumming</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://thedodsonhometeam.com/communities/gainesville</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -31,12 +56,22 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://thedodsonhometeam.com/privacy.html</loc>
+    <loc>https://thedodsonhometeam.com/blog/moving-to-buford</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://thedodsonhometeam.com/blog/best-realtor-suwanee</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://thedodsonhometeam.com/privacy</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://thedodsonhometeam.com/terms.html</loc>
+    <loc>https://thedodsonhometeam.com/terms</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
