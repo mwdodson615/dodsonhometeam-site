@@ -26,7 +26,8 @@ header { background: var(--white); border-bottom: 1px solid #eee; position: stic
 }
 nav a { margin-left: 28px; color: var(--dark); font-weight: 500; }
 .btn { display: inline-block; background: var(--kw-red); color: var(--white); padding: 12px 24px; border-radius: 4px; font-weight: 600; }
-.btn-outline { background: transparent; color: var(--white); border: 2px solid var(--white); }
+.btn-outline { background: transparent; color: var(--kw-red); border: 2px solid var(--kw-red); }
+.hero .btn-outline { color: var(--white); border-color: var(--white); }
 
 /* Hero */
 .hero { position: relative; height: 85vh; min-height: 560px; background: #000 center/cover no-repeat; display: flex; align-items: center; color: var(--white); }
