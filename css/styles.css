@@ -51,6 +51,12 @@ h2 { font-size: 2.2rem; margin-bottom: 12px; }
 .card-body { padding: 20px; }
 .areas { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 16px; }
 .area-card { background: var(--light); padding: 20px; text-align: center; border-radius: 6px; font-weight: 600; }
+.blog-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
+.blog-card { background: var(--white); border-radius: 8px; padding: 24px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
+.blog-card h2 { font-size: 1.4rem; margin-bottom: 12px; }
+.blog-card p { color: var(--medium); margin-bottom: 20px; }
+.nearby-communities { margin-top: 48px; }
+.nearby-communities .areas { margin-top: 20px; }
 
 /* Team */
 .team-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; }
