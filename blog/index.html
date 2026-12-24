@@ -3,19 +3,43 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/favicon.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <title>North Georgia Real Estate Blog | The Dodson Home Team</title>
-  <meta name="description" content="Local real estate insights, neighborhood guides, and market updates for Buford, Suwanee, Sugar Hill, Flowery Branch, Cumming, Gainesville and North Georgia from The Dodson Home Team.">
-  <link rel="stylesheet" href="../css/styles.css">
+  <meta name="description" content="Local real estate insights, neighborhood guides, and market updates for Buford, Suwanee, Sugar Hill, and North Georgia from The Dodson Home Team.">
+  <link rel="canonical" href="https://thedodsonhometeam.com/blog/">
+  <meta property="og:title" content="North Georgia Real Estate Blog | The Dodson Home Team">
+  <meta property="og:description" content="Local real estate insights, neighborhood guides, and market updates for Buford, Suwanee, Sugar Hill, and North Georgia from The Dodson Home Team.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://thedodsonhometeam.com/blog/">
+  <meta property="og:image" content="https://thedodsonhometeam.com/images/team.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="North Georgia Real Estate Blog | The Dodson Home Team">
+  <meta name="twitter:description" content="Local real estate insights, neighborhood guides, and market updates for Buford, Suwanee, Sugar Hill, and North Georgia from The Dodson Home Team.">
+  <meta name="twitter:image" content="https://thedodsonhometeam.com/images/team.jpg">
+  <link rel="stylesheet" href="/css/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://thedodsonhometeam.com/"},
+      {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://thedodsonhometeam.com/blog/"}
+    ]
+  }
+  </script>
 </head>
 <body>
   <header>
     <div class="container header-inner">
-      <a href="../index.html" class="logo"><img src="../images/logo-primary.png" alt="The Dodson Home Team"></a>
+      <a href="/" class="logo"><img src="/images/logo-primary.png" alt="The Dodson Home Team"></a>
       <nav id="main-nav">
-        <a href="../index.html">Home</a>
-        <a href="../communities/">Communities</a>
-        <a href="../blog/">Blog</a>
-        <a href="../contact.html">Contact</a>
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/communities/">Areas We Serve</a>
+        <a href="/blog/">Blog</a>
+        <a href="/contact">Contact</a>
       </nav>
       <button class="menu-toggle" aria-label="Menu" onclick="document.getElementById('main-nav').classList.toggle('open')">☰</button>
     </div>
@@ -24,21 +48,33 @@
     <div class="container">
       <h1>North Georgia Real Estate Blog</h1>
       <p class="section-sub">Local insights, neighborhood guides, and market updates from Mike & Stacey Dodson.</p>
-      <p>Blog posts coming soon. We will share helpful information about buying and selling homes in Buford, Suwanee, Sugar Hill, Flowery Branch, Cumming, Gainesville, and surrounding North Georgia communities.</p>
-      <a href="../contact.html" class="btn" style="margin-top:24px;">Have a Question? Contact Us</a>
+      <div class="blog-grid">
+        <article class="blog-card">
+          <h2>Moving to Buford, GA? What You Should Know</h2>
+          <p>Buford offers established neighborhoods, Lake Lanier access, and strong schools. Mike &amp; Stacey Dodson share what buyers should know before making a move.</p>
+          <a href="/blog/moving-to-buford" class="btn">Read the Buford Guide</a>
+        </article>
+        <article class="blog-card">
+          <h2>Best Realtor in Suwanee, GA: Why Local Expertise Matters</h2>
+          <p>Suwanee is known for top-rated schools and family-friendly neighborhoods. Learn why local knowledge of school zones, traffic, and buyer demand matters.</p>
+          <a href="/blog/best-realtor-suwanee" class="btn">Read the Suwanee Guide</a>
+        </article>
+      </div>
+      <a href="/contact" class="btn" style="margin-top:32px;">Have a Question? Contact Us</a>
+    </div>
+  </section>
+  <section class="cta" style="background:#111; color:#fff; text-align:center; padding:60px 20px;">
+    <div class="container">
+      <h2 style="font-size:2rem; margin-bottom:16px;">Ready to talk about your next home?</h2>
+      <p style="margin-bottom:24px;">Mike and Stacey are here to help buyers and sellers across North Georgia.</p>
+      <a href="/contact" class="btn">Contact The Dodson Home Team</a>
     </div>
   </section>
   <footer>
     <div class="container">
-      <p>Mike Dodson (GA #405886) & Stacey Dodson (GA #394560) · Affiliated with Keller Williams North Atlanta</p>
+      <p>Mike Dodson (GA #405886) &amp; Stacey Dodson (GA #394560) · Affiliated with Keller Williams North Atlanta</p>
+      <p style="margin-top:16px;"><a href="/privacy">Privacy Policy</a> | <a href="/terms">Terms of Use</a></p>
     </div>
-  <section class="cta" style="background:#111; color:#fff; text-align:center; padding:60px 20px;">
-  <div class="container">
-    <h2 style="font-size:2rem; margin-bottom:16px;">Ready to talk about your next home?</h2>
-    <p style="margin-bottom:24px;">Mike and Stacey are here to help buyers and sellers across North Georgia.</p>
-    <a href="../contact.html" class="btn">Contact The Dodson Home Team</a>
-  </div>
-</section>
-</footer>
+  </footer>
 </body>
 </html>
