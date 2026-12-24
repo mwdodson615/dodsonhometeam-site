@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Compare the estimated costs of renovating your home and purchasing another with the Dodson Home Team Move or Improve Simulator.">
+<title>Move or Improve? | My Next Move | The Dodson Home Team</title>
+<style>
+:root{--red:#CE011F;--ink:#19191b;--gray:#4D4D4D;--muted:#636367;--line:#dedee2;--surface:#f5f5f6;--white:#fff;--warning:#8c2227;--shadow:0 10px 34px #0000000a;--radius:16px}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:20px}body{margin:0;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.5;font-size:16px}button,input,select{font:inherit}a{color:var(--red)}button,a,input,select,summary{outline-offset:4px}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #9A0017}button{cursor:pointer}h1,h2,h3,p{margin:0 0 12px}h1,h2,h3{line-height:1.13;letter-spacing:-.035em}h1{font-size:clamp(3rem,7vw,5.1rem);margin:8px 0 12px}h2{font-size:clamp(1.5rem,3vw,2rem)}h3{font-size:1.22rem}p{color:var(--gray)}.red{color:var(--red)}.container{width:min(1320px,100%);margin:0 auto;padding-inline:clamp(16px,4vw,48px)}.header{border-bottom:1px solid var(--line);background:#fff}.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:17px}.brand{display:flex;align-items:center;gap:10px}.brandmark{background:var(--red);color:#fff;border-radius:11px;width:44px;height:44px;display:grid;place-items:center;font-size:24px;font-weight:800;letter-spacing:-.1em;line-height:1}.brand strong{display:block;letter-spacing:-.04em;font-size:1.12rem;line-height:1}.brand small{font-size:.68rem;letter-spacing:.095em;font-weight:750;color:#4D4D4D}.tagline{font-size:.88rem;color:#4D4D4D;font-weight:700}.intro{max-width:850px;padding:46px 0 22px}.eyebrow{color:var(--red);font-size:.78rem;font-weight:800;letter-spacing:.1em}.intro>p{font-size:1.15rem;max-width:670px}.notice{padding:13px 15px;border-left:4px solid var(--red);background:var(--surface);border-radius:7px;font-size:.9rem;color:var(--gray);max-width:760px}.utility{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 28px}.button,button{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:8px;font-weight:700;min-height:44px;padding:10px 17px;text-decoration:none;text-align:center}.primary{background:var(--red);color:#fff}.primary:hover{background:#a60018}.secondary{background:#fff;border:1px solid #b8b8bc;color:var(--ink)}.secondary:hover{background:var(--surface)}.workspace{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:start}.section-title{margin:0 0 14px}.section-title p{font-size:.92rem;color:var(--muted)}.group{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin:0 0 16px;overflow:hidden;box-shadow:var(--shadow)}.group>summary{list-style:none;display:flex;align-items:center;gap:12px;cursor:pointer;padding:18px 20px;font-weight:750;font-size:1.1rem}.group>summary::-webkit-details-marker{display:none}.group>summary:after{content:"+";font-size:1.4rem;color:var(--red);margin-left:auto;line-height:1}.group[open]>summary:after{content:"−"}.group[open]>summary{border-bottom:1px solid var(--line)}.group-body{padding:16px 20px 20px}.group-body>p{font-size:.9rem;margin-bottom:16px;color:var(--muted)}.field-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 14px}.field{min-width:0}.field label{display:block;font-size:.9rem;font-weight:700;line-height:1.3}.field input,.field select{width:100%;min-width:0;border:1px solid #bfc0c5;border-radius:7px;padding:9px 10px;background:#fff;min-height:44px;color:var(--ink);margin-top:6px}.field input:disabled{background:#f1f1f1;color:#666;cursor:not-allowed}.help{color:var(--muted);font-size:.77rem;line-height:1.35;margin:5px 0 0}.field-error{font-size:.82rem;color:var(--red);margin:5px 0 0;font-weight:700}.field-error:empty{display:none}input[aria-invalid=true],select[aria-invalid=true]{border-color:var(--red);box-shadow:0 0 0 1px var(--red)}.full-width{grid-column:1/-1}.results{min-width:0}.hero-card{background:#19191b;color:white;border-radius:var(--radius);padding:23px;box-shadow:0 12px 30px #0002;margin-bottom:15px}.hero-kicker{font-size:.76rem;letter-spacing:.09em;font-weight:800;color:#ddd}.hero-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:18px 0}.hero-grid span{font-size:.85rem;color:#ddd}.hero-grid strong{display:block;font-size:clamp(1.6rem,3.3vw,2.4rem);letter-spacing:-.045em;line-height:1.15;overflow-wrap:anywhere;margin:5px 0 12px;font-variant-numeric:tabular-nums}.bar{background:#ffffff20;border-radius:10px;height:8px;overflow:hidden}.bar i{height:100%;display:block;background:#b9b9be;border-radius:10px;transition:width .18s}.hero-grid>div:last-child i{background:var(--red)}.hero-insight{font-size:1rem;font-weight:600;background:#ffffff12;padding:12px 13px;border-radius:8px}.panel{border:1px solid var(--line);border-radius:var(--radius);padding:20px;margin:0 0 15px;background:#fff;box-shadow:var(--shadow)}.muted{color:var(--muted);font-size:.9rem}.small{font-size:.8rem}.two-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.cash-card{background:var(--surface);border-radius:9px;padding:14px;min-width:0}.cash-card h4{font-size:.83rem;margin:0;color:var(--gray)}.cash-card strong{display:block;font-size:1.45rem;letter-spacing:-.04em;overflow-wrap:anywhere;margin:4px 0}.cash-card p{font-size:.78rem;margin:4px 0 0}.warning,.error-banner{padding:12px 14px;border-radius:8px;background:#ffeff0;border:1px solid #edb0b7;color:#861421;font-size:.9rem;font-weight:600;margin-top:14px}.error-banner{margin:0 0 20px}.detail-list{margin:0}.detail-list>div{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-bottom:1px solid var(--line);padding:10px 0;font-size:.88rem}.detail-list>div:last-child{border-bottom:0}.detail-list dt{color:var(--gray)}.detail-list dd{margin:0;text-align:right;font-weight:750;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}.detail-list .emphasis{font-weight:750;color:var(--ink);border-top:1px solid #a7a7aa}.table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:.86rem;table-layout:fixed}th,td{text-align:right;padding:9px 5px;border-bottom:1px solid var(--line);overflow-wrap:anywhere;font-variant-numeric:tabular-nums}th:first-child,td:first-child{text-align:left;width:44%}thead th{color:#4d4d4d;font-size:.78rem}tbody th{font-weight:500;color:var(--gray)}tbody tr.emphasis th,tbody tr.emphasis td{font-weight:750;color:var(--ink);background:var(--surface)}.plain-insight{font-weight:750;border-left:4px solid var(--red);background:#f5f5f6;margin:15px 0;padding:10px 12px;font-size:.94rem}.note{font-size:.8rem;color:var(--gray);line-height:1.4}.nextstep{border-top:3px solid var(--red)}.nextstep p{font-size:.9rem}.nextstep .small{margin:9px 0 0}.result-invalid{background:var(--surface);padding:20px;border-radius:12px;color:var(--gray)}.methodology{margin:38px 0 26px;border-top:1px solid var(--line);padding-top:24px;max-width:950px}.methodology details{padding:12px 0;border-bottom:1px solid var(--line)}.methodology details summary{font-weight:700;cursor:pointer}.methodology details p{font-size:.88rem;padding-top:12px}.skip{position:absolute;top:-100px}.skip:focus{top:0;background:#fff;z-index:100;padding:12px}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}footer{background:#f5f5f6;border-top:1px solid var(--line);padding:24px 0;font-size:.86rem;color:#4d4d4d}footer span{font-size:.8rem}[hidden]{display:none!important}
+@media(max-width:920px){.workspace{gap:18px}.field-grid{grid-template-columns:1fr}.hero-grid{gap:10px}.hero-card,.panel{padding:17px}}
+@media(max-width:720px){.workspace{grid-template-columns:1fr}.field-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.intro{padding-top:30px}.tagline{display:none}.hero-grid strong{font-size:2rem}.utility>*{flex:1 1 auto}.methodology{margin-top:22px}}
+@media(max-width:460px){.field-grid{grid-template-columns:1fr}.group-body{padding:15px}.group>summary{padding:15px}.hero-grid strong{font-size:1.55rem}.hero-card,.panel{padding:15px}table{font-size:.78rem}.two-cards{gap:8px}.cash-card{padding:10px}.cash-card strong{font-size:1.25rem}.brand small{font-size:.62rem}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+@media print{body{font-size:11pt}.header{border-bottom:1px solid #666}.container{width:100%;padding:0 12pt}.utility,.skip,.nextstep button,.sr-only{display:none!important}.workspace{display:block}.intro{padding:12pt 0}.group,.panel,.hero-card{box-shadow:none;break-inside:avoid}.hero-card{background:#f4f4f4;color:#000;border:1px solid #aaa}.hero-kicker,.hero-grid span{color:#333}.hero-insight{background:#eee}.field input,.field select{border:0;padding:0;min-height:20px}.field-grid{grid-template-columns:repeat(2,1fr)}.tagline{display:block}.group>summary:after{display:none}.group-body{padding:12px}.help{font-size:8pt}.methodology{break-before:auto}footer{padding:12pt 0}}
+
+</style>
+
+
+</head>
+<body>
+<a class="skip" href="#simulator">Skip to calculator</a>
+<header class="header"><div class="container header-inner"><div class="brand"><span class="brandmark" aria-hidden="true">M.</span><div><strong>MY NEXT MOVE<span class="red">.</span></strong><small>THE DODSON HOME TEAM</small></div></div><div class="tagline">Serving Not Selling.</div></div></header>
+<main class="container" id="simulator" tabindex="-1">
+<section class="intro">
+<div class="eyebrow">YOUR HOME. YOUR DECISION.</div>
+<h1>Move or <span class="red">improve?</span></h1>
+<p>Before you decide whether to renovate or relocate, compare the numbers side by side. Change the example assumptions to explore what's possible.</p>
+<div class="notice"><strong>Planning tool, not a recommendation.</strong> All prefilled values are fictional. No sign-up, personal contact details, analytics, or data transmission. Review your actual costs with qualified professionals.</div>
+</section>
+<div class="utility"><button type="button" id="reset" class="secondary">Reset example</button><button type="button" id="print" class="secondary">Print / save as PDF</button><a class="button primary" href="#results">See comparison</a></div>
+<div id="summary-error" class="error-banner" role="alert" hidden></div>
+<div class="workspace">
+<section aria-label="Adjust your assumptions" class="inputs">
+<div class="section-title"><h2>Build your scenario</h2><p>Four sections. Results update as you edit valid numbers.</p></div>
+<form id="assumptions-form" novalidate autocomplete="off"></form>
+<noscript><p>This simulator needs JavaScript to calculate results. Enable JavaScript or contact your real estate professional.</p></noscript>
+</section>
+<section class="results" id="results" tabindex="-1" aria-label="Your comparison">
+<div class="section-title"><h2>Your comparison</h2><p id="as-of">Illustrative estimates only</p></div>
+<div id="result-invalid" class="result-invalid" hidden>Complete or correct the highlighted assumptions to calculate your comparison.</div>
+<div id="result-content">
+<div id="monthly-hero" class="hero-card">
+<div class="hero-kicker">ESTIMATED INITIAL MONTHLY HOUSING CASH FLOW</div>
+<div class="hero-grid"><div><span>Stay &amp; improve</span><strong id="stay-month"></strong><div class="bar"><i id="stay-bar"></i></div></div><div><span>Sell &amp; move</span><strong id="move-month"></strong><div class="bar"><i id="move-bar"></i></div></div></div>
+<div class="hero-insight" id="monthly-insight"></div>
+</div>
+<div class="panel">
+<h3>Cash needed at the start</h3>
+<p class="muted">Includes separate cash needed beyond sale proceeds for moving. Compare against the separate cash you said was available.</p>
+<div id="cash-cards" class="two-cards"></div><div id="cash-warning" class="warning" hidden></div>
+</div>
+<div class="panel">
+<h3>How the move works</h3>
+<dl id="move-breakdown" class="detail-list"></dl>
+</div>
+<div class="panel">
+<h3>What the renovation costs</h3>
+<dl id="reno-breakdown" class="detail-list"></dl>
+</div>
+<div class="panel">
+<h3>Monthly cash flow breakdown</h3>
+<div id="monthly-table"></div>
+<p class="muted small">First-month estimates. Loan and mortgage-insurance payments stop at the modeled payoff/end dates in the horizon calculation.</p>
+</div>
+<div class="panel">
+<h3 id="horizon-title">Five-year view</h3>
+<p class="muted">Includes cash payments and estimated gross home equity, using the same comparison period for both paths.</p>
+<div id="horizon-table"></div>
+<div class="plain-insight" id="position-insight"></div>
+<div class="note">Cash-adjusted equity = estimated equity at the end of the period minus net housing cash paid during the period, including the initial cash commitment. It is not overall net worth or investment return. This avoids counting loan principal as a pure expense while ignoring the equity it creates.</div>
+</div>
+<div class="panel nextstep"><h3>Numbers are only part of the decision.</h3><p>Compare the time, disruption, property features, travel needs and other trade-offs that matter to you.</p><button type="button" class="secondary" id="download">Download my scenario summary</button><p class="muted small">The text file is created on your device. Nothing is submitted to us.</p></div>
+</div>
+<div class="sr-only" id="announcement" role="status" aria-live="polite"></div>
+</section></div>
+<section class="methodology"><h2>How to read these estimates</h2><details><summary>Calculation assumptions and limitations</summary><p>All loans are modeled as fixed-rate, fully amortizing loans with regular monthly payments. The tool does not model adjustable-rate loans, interest-only HELOCs, balloon payments, loan qualification, credit, lender fees that you omit, escrow changes, appreciation certainty, investment opportunity costs, capital gains taxes, income tax deductions, refinancing, inflation, staged renovation draws, unexpected repairs, overlapping ownership beyond entered transition costs, or future selling expenses. A negative net sale proceeds result means a potential cash requirement at closing, not available equity. Enter a lender's current payoff quote when refining the estimate, and account for the difference from unpaid principal separately in sale costs.</p><p>Any value added by renovation and annual property-value changes are user assumptions. Neither is guaranteed. Taxes, insurance, dues and maintenance are held constant apart from the entered renovation adjustment. Costs called a maintenance reserve may not be spent; they are nevertheless included as a budgeting outflow. A future sale of either home would incur additional costs not included in projected gross equity. Closing costs may include escrow funding that is a cash outlay rather than an economic expense; this tool measures cash flow.</p><p>No lender or appraiser has reviewed the individual scenario. This is educational information, not financial, tax, legal, lending, or real estate advice or an offer of financing.</p></details>
+<details><summary>Privacy and equal housing</summary><p>This standalone calculator does not request contact details or store or transmit entered numbers. Results remain in the current page session; print and downloads are user-controlled. It uses only property and cost assumptions and is available to everyone on the same terms. It does not score people, infer protected characteristics, qualify applicants, or recommend neighborhoods. The site host may have its own standard access logs.</p></details>
+</section>
+</main>
+<footer><div class="container"><strong>The Dodson Home Team</strong> · Keller Williams North Atlanta<br><span>Georgia licensed real estate agents · Equal Housing Opportunity · Educational simulator</span></div></footer>
+<script>
+/* Move or Improve v1.0.0. Pure deterministic calculator; USD, nominal monthly amortization. */
+(function (root, factory) {
+  'use strict';
+  const api = factory();
+  if (typeof module === 'object' && module.exports) module.exports = api;
+  else root.MoveOrImprove = api;
+})(typeof globalThis === 'object' ? globalThis : this, function () {
+  'use strict';
+  const VERSION = '1.0.0';
+  // Each entry: key, label, illustrative default, min, max, step, description.
+  const groups = [
+    {id:'current',title:'Your current home',description:'Use estimated market value and the current unpaid principal, not the original loan amount.',fields:[
+      ['homeValue','Estimated current home value ($)',550000,0,100000000,1000,'A hypothetical market value; not an appraisal.'],
+      ['balance','First mortgage balance ($)',250000,0,100000000,1000,'Outstanding principal. Enter 0 if there is no mortgage.'],
+      ['rate','First mortgage interest rate (%)',3.25,0,30,0.01,'Annual note rate, not APR. Fixed-rate approximation.'],
+      ['term','First mortgage months remaining',240,1,600,1,'Example: 20 years = 240 months.'],
+      ['secondBalance','Other amortizing home loan balance ($)',0,0,100000000,1000,'Optional second mortgage or fixed amortizing home-equity loan.'],
+      ['secondRate','Other home loan interest rate (%)',8,0,30,0.01,'Fixed-rate approximation only.'],
+      ['secondTerm','Other home loan months remaining',120,1,600,1,'Ignored when the balance is zero.'],
+      ['oldTax','Annual property tax ($)',4200,0,1000000,100,'Use the current bill; not a local tax estimate.'],
+      ['oldInsurance','Annual homeowners insurance ($)',1800,0,1000000,100,'Use your actual annual premium estimate.'],
+      ['oldHoa','Monthly HOA/condo dues ($)',0,0,100000,10,'Enter 0 if none.'],
+      ['oldMaintenance','Monthly maintenance reserve ($)',150,0,100000,10,'A budgeting estimate; not a guaranteed cost.'],
+      ['oldMI','Monthly mortgage insurance ($)',0,0,100000,10,'Separate from homeowners insurance.'],
+      ['oldMIMonths','Expected remaining mortgage insurance months',0,0,600,1,'Your estimate, capped at first-mortgage payoff.']
+    ]},
+    {id:'renovate',title:'Stay and improve',description:'Model a defined renovation budget and fixed-rate financing, if any.',fields:[
+      ['renovation','Base renovation budget ($)',75000,0,100000000,1000,'Include labor, materials and expected permits in the base.'],
+      ['contingency','Renovation contingency (%)',10,0,100,0.1,'Added to the base budget.'],
+      ['financePct','Percent of total budget financed (%)',60,0,100,0.01,'Remaining share is paid in cash.'],
+      ['renoRate','Renovation loan interest rate (%)',8,0,30,0.01,'Assumes a fixed-rate, fully amortizing loan.'],
+      ['renoTerm','Renovation loan term (months)',180,1,600,1,'Example: 15 years = 180 months.'],
+      ['renoOther','Other upfront improvement costs ($)',0,0,100000000,100,'Costs outside the budget: e.g. loan fees or temporary moving expenses. Do not double count.'],
+      ['renoAddedValue','Estimated value added by renovation ($)',40000,0,100000000,1000,'User estimate, not the renovation spend. Enter 0 if unknown.'],
+      ['renoCarryingDelta','Change in monthly carrying costs after renovation ($)',0,-100000,100000,10,'Positive for higher tax/insurance/upkeep; negative for lower. Excludes mortgage insurance.']
+    ]},
+    {id:'move',title:'Sell and move',description:'Estimate sale proceeds, replacement purchase costs and a new loan.',fields:[
+      ['sellingPct','Estimated variable selling costs (%)',6,0,100,0.1,'Enter your own total hypothetical percentage. Fees and broker compensation are negotiable; this is not a quoted rate.'],
+      ['sellingFlat','Other fixed sale expenses ($)',5500,0,100000000,100,'Closing adjustments, repairs, other payoffs/fees and concessions not included in the percentage. Include payoff quote adjustments not already in the loan balances; do not duplicate debt principal.'],
+      ['price','Replacement home purchase price ($)',700000,0,100000000,1000,'Hypothetical price; not a specific listing.'],
+      ['buyCosts','Buyer closing and prepaid costs ($)',14000,0,100000000,100,'Enter total out-of-pocket purchase costs besides down payment; gross of costs not covered by others, net of credits.'],
+      ['movingCosts','Moving and transition expenses ($)',4000,0,100000000,100,'Include non-overlapping moving, temporary housing and overlap costs.'],
+      ['downPct','Target down payment (%)',35,0,100,0.1,'Used only in target-down-payment mode.'],
+      ['newRate','New mortgage interest rate (%)',6.25,0,30,0.01,'Hypothetical annual note rate; not a live quote.'],
+      ['newTerm','New mortgage term (months)',360,1,600,1,'Example: 30 years = 360 months.'],
+      ['newTax','Annual property tax ($)',5400,0,1000000,100,'Use an estimate for the new property, not the seller’s bill alone.'],
+      ['newInsurance','Annual homeowners insurance ($)',2400,0,1000000,100,'Enter an estimated premium.'],
+      ['newHoa','Monthly HOA/condo dues ($)',0,0,100000,10,'Enter 0 if none.'],
+      ['newMaintenance','Monthly maintenance reserve ($)',150,0,100000,10,'A monthly budgeting estimate.'],
+      ['newMI','Monthly mortgage insurance ($)',0,0,100000,10,'Enter estimated applicable premium; no automated underwriting.'],
+      ['newMIMonths','Expected mortgage insurance months',0,0,600,1,'Your estimate, capped at first-mortgage payoff.']
+    ]},
+    {id:'assumptions',title:'Your comparison assumptions',description:'Future values are hypothetical, not forecasts. Use a common starting cash amount for both paths.',fields:[
+      ['availableCash','Available separate cash for either plan ($)',50000,0,100000000,1000,'Exclude sale proceeds and reserves you do not want to use. This is not an affordability assessment.'],
+      ['horizonYears','Comparison horizon (years)',5,1,30,1,'Both options use the same number of months.'],
+      ['stayGrowth','Annual value change: stay (%)',0,-20,20,0.1,'Compounded annually from estimated value after renovation. Default 0%.'],
+      ['moveGrowth','Annual value change: move (%)',0,-20,20,0.1,'Compounded annually from purchase price. Default 0%.']
+    ]}
+  ];
+  const definitions = groups.flatMap(g => g.fields);
+  const DEFAULTS = Object.freeze(Object.fromEntries(definitions.map(f=>[f[0],f[2]]).concat([['downMode','proceeds']])));
+  function validate(input) {
+    const errors = {};
+    for (const [key,label,,min,max,step] of definitions) {
+      const v=input[key];
+      if(typeof v!=='number'||!Number.isFinite(v)||v<min||v>max||(step===1&&!Number.isInteger(v))) {
+        errors[key]=label+': enter '+(step===1?'a whole number':'a number')+' from '+min.toLocaleString('en-US')+' to '+max.toLocaleString('en-US')+'.';
+      }
+    }
+    if(!['proceeds','target'].includes(input.downMode)) errors.downMode='Select a down payment method.';
+    if (!errors.oldTax&&!errors.oldInsurance&&!errors.oldHoa&&!errors.oldMaintenance&&!errors.renoCarryingDelta &&
+        input.oldTax/12+input.oldInsurance/12+input.oldHoa+input.oldMaintenance+input.renoCarryingDelta<0) {
+      errors.renoCarryingDelta='The change cannot make monthly carrying costs negative.';
+    }
+    return errors;
+  }
+  // Formula evaluated via log1p/expm1 for numerical stability at small rates.
+  function payment(principal, annualRate, months) {
+    if(![principal,annualRate,months].every(Number.isFinite)||principal<0||annualRate<0||!Number.isInteger(months)||months<1) throw new RangeError('Invalid loan terms');
+    if(principal===0) return 0;
+    const r=annualRate/1200;
+    return r===0 ? principal/months : principal*r/-Math.expm1(-months*Math.log1p(r));
+  }
+  // A month-by-month balance calculation accounts for the final payoff and loans
+  // that expire before the comparison horizon; no intermediate display rounding.
+  function amortize(principal, annualRate, months, horizonMonths) {
+    if(!Number.isInteger(horizonMonths)||horizonMonths<0) throw new RangeError('Invalid comparison term');
+    const monthly=payment(principal,annualRate,months), r=annualRate/1200;
+    let remaining=principal, paid=0, interest=0;
+    for(let m=0;m<Math.min(months,horizonMonths)&&remaining>0;m++) {
+      const charge=remaining*r;
+      // Last contractual payment closes any floating-point remainder.
+      const cash=m===months-1 ? remaining+charge : Math.min(monthly,remaining+charge);
+      remaining=Math.max(0,remaining+charge-cash);
+      paid+=cash; interest+=charge;
+    }
+    return {monthly,paid,interest,remaining,principalPaid:principal-remaining};
+  }
+  function insuranceCost(monthly, duration, loanPrincipal, loanTerm, horizon) {
+    const months=loanPrincipal>0?Math.min(duration,loanTerm):0;
+    return {monthly:months>0?monthly:0, total:monthly*Math.min(months,horizon)};
+  }
+  function calculate(input) {
+    const errors=validate(input);
+    if(Object.keys(errors).length) return {ok:false,errors};
+    const x=input,H=x.horizonYears*12;
+    const first=amortize(x.balance,x.rate,x.term,H);
+    const second=amortize(x.secondBalance,x.secondRate,x.secondTerm,H);
+    const debtToday=x.balance+x.secondBalance;
+    const grossEquity=x.homeValue-debtToday;
+    const saleFees=x.homeValue*x.sellingPct/100+x.sellingFlat;
+    const netProceeds=x.homeValue-debtToday-saleFees;
+    const renovationBudget=x.renovation*(1+x.contingency/100);
+    const renoPrincipal=renovationBudget*x.financePct/100;
+    const renoCash=renovationBudget-renoPrincipal+x.renoOther;
+    const renoLoan=amortize(renoPrincipal,x.renoRate,x.renoTerm,H);
+    const oldCarry=x.oldTax/12+x.oldInsurance/12+x.oldHoa+x.oldMaintenance+x.renoCarryingDelta;
+    const oldMI=insuranceCost(x.oldMI,x.oldMIMonths,x.balance,x.term,H);
+    const buyTransition=x.buyCosts+x.movingCosts;
+    // Proceeds mode uses only positive proceeds remaining after transaction/transition
+    // costs for down payment. No drawing from separate cash for extra down payment.
+    const down=x.downMode==='proceeds' ? Math.min(x.price,Math.max(0,netProceeds-buyTransition)) : x.price*x.downPct/100;
+    const newPrincipal=x.price-down;
+    const newLoan=amortize(newPrincipal,x.newRate,x.newTerm,H);
+    const newCarry=x.newTax/12+x.newInsurance/12+x.newHoa+x.newMaintenance;
+    const newMI=insuranceCost(x.newMI,x.newMIMonths,newPrincipal,x.newTerm,H);
+    // Positive = external cash contribution; negative = sale cash retained.
+    const moveUpfront=buyTransition+down-netProceeds;
+    const stayUpfront=renoCash;
+    const stayMonthly=first.monthly+second.monthly+renoLoan.monthly+oldCarry+oldMI.monthly;
+    const moveMonthly=newLoan.monthly+newCarry+newMI.monthly;
+    const stayDebt=first.remaining+second.remaining+renoLoan.remaining;
+    const moveDebt=newLoan.remaining;
+    const stayValue=(x.homeValue+x.renoAddedValue)*Math.pow(1+x.stayGrowth/100,x.horizonYears);
+    const moveValue=x.price*Math.pow(1+x.moveGrowth/100,x.horizonYears);
+    const stayRecurring=first.paid+second.paid+renoLoan.paid+oldCarry*H+oldMI.total;
+    const moveRecurring=newLoan.paid+newCarry*H+newMI.total;
+    const path=(monthly,upfront,debt,value,recurring,interest,loanPayment,carrying,mi)=>({
+      monthly,upfront,cashNeeded:Math.max(0,upfront),cashReleased:Math.max(0,-upfront),
+      availableAfterUpfront:x.availableCash-upfront,shortfall:Math.max(0,upfront-x.availableCash),
+      debt,value,equity:value-debt,recurring,netCashOutflow:upfront+recurring,
+      financialPosition:value-debt-upfront-recurring,
+      interest,loanPayment,carrying,mi
+    });
+    const stay=path(stayMonthly,stayUpfront,stayDebt,stayValue,stayRecurring,
+        first.interest+second.interest+renoLoan.interest,first.monthly+second.monthly+renoLoan.monthly,oldCarry,oldMI.monthly);
+    const move=path(moveMonthly,moveUpfront,moveDebt,moveValue,moveRecurring,
+        newLoan.interest,newLoan.monthly,newCarry,newMI.monthly);
+    return {ok:true,version:VERSION,horizonYears:x.horizonYears,grossEquity,saleFees,netProceeds,
+      renovationBudget,renoPrincipal,renoCash,down,newPrincipal,buyTransition,
+      stay,move,monthlyDifference:move.monthly-stay.monthly,
+      positionDifference:move.financialPosition-stay.financialPosition};
+  }
+  return Object.freeze({VERSION,groups,DEFAULTS,validate,payment,amortize,calculate});
+});
+
+</script>
+<script>
+/* Browser adapter for Move or Improve. No network calls, external libraries or storage. */
+(function(){
+  'use strict';
+  const E=window.MoveOrImprove;
+  if(!E) return;
+  const $=id=>document.getElementById(id), money=n=>new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0}).format(Math.abs(n)<.5?0:n);
+  const signed=n=>n>0.005?'+'+money(n):money(n);
+  const form=$('assumptions-form'), fieldMap=new Map();
+  let latest=null, values=null, lastAnnouncement='', printState=[];
+  // Production integrator can explicitly set a same-origin relative contact route.
+  // Leave null for the local-only package. No calculator values are appended to the URL.
+  const CONTACT_PATH=null;
+  const el=(tag,cls,txt)=>{const a=document.createElement(tag);if(cls)a.className=cls;if(txt!==undefined)a.textContent=txt;return a};
+  function addField(parent,def){
+    const [key,label,initial,min,max,step,help]=def, wrapper=el('div','field');
+    const lbl=el('label','',label);lbl.htmlFor='f-'+key;
+    const input=el('input');input.type='number';input.id='f-'+key;input.name=key;input.value=initial;
+    input.min=min;input.max=max;input.step=step===1?'1':'any';input.inputMode=step===1?'numeric':'decimal';
+    input.setAttribute('aria-describedby','help-'+key+' err-'+key);
+    const hint=el('p','help',help);hint.id='help-'+key;
+    const error=el('p','field-error');error.id='err-'+key;
+    wrapper.append(lbl,input,hint,error);parent.append(wrapper);fieldMap.set(key,{input,error});
+  }
+  function addDownMode(parent){
+    const wrapper=el('div','field full-width'), label=el('label','','Down payment strategy');
+    label.htmlFor='f-downMode';
+    const select=el('select');select.id='f-downMode';select.name='downMode';
+    [['proceeds','Apply net sale proceeds after purchase and moving costs'],['target','Choose a target down payment percentage']].forEach(([value,text])=>{
+      const o=el('option','',text);o.value=value;select.append(o);
+    });
+    select.value=E.DEFAULTS.downMode;select.setAttribute('aria-describedby','help-downMode err-downMode');
+    const hint=el('p','help','Proceeds mode uses the available net sale proceeds, capped at the purchase price. Target mode uses your specified down payment, which may require additional cash.');
+    hint.id='help-downMode';const err=el('p','field-error');err.id='err-downMode';
+    wrapper.append(label,select,hint,err);parent.append(wrapper);fieldMap.set('downMode',{input:select,error:err});
+  }
+  E.groups.forEach((g,i)=>{
+    const details=el('details','group');details.id='group-'+g.id;details.open=i===0;
+    const summary=el('summary','',g.title), body=el('div','group-body'), description=el('p','',g.description), grid=el('div','field-grid');
+    g.fields.forEach(f=>{if(f[0]==='downPct')addDownMode(grid);addField(grid,f)});
+    body.append(description,grid);details.append(summary,body);form.append(details);
+  });
+  function getInput(){
+    const x={};for(const [key,{input}] of fieldMap){
+      x[key]=key==='downMode'?input.value:input.value.trim()===''||input.validity.badInput?NaN:input.valueAsNumber;
+    }
+    // Ignore disabled target percentage while preserving user input for target mode.
+    if(x.downMode==='proceeds')x.downPct=E.DEFAULTS.downPct;
+    return x;
+  }
+  function setText(id,value){$(id).textContent=value}
+  function clearErrors(errors){
+    for(const [key,{input,error}] of fieldMap){
+      const message=errors[key]||''; error.textContent=message;
+      input.setAttribute('aria-invalid',message?'true':'false');
+    }
+    const count=Object.keys(errors).length;
+    $('summary-error').hidden=count===0;
+    if(count){const first=Object.keys(errors)[0];
+      $('summary-error').replaceChildren(el('strong','',count+' assumption'+(count===1?' needs':'s need')+' attention. '));
+      const link=el('a','','Go to first error');link.href='#f-'+first;
+      link.addEventListener('click',e=>{e.preventDefault();const input=fieldMap.get(first).input;input.closest('details').open=true;input.focus();input.scrollIntoView({block:'center'});});
+      $('summary-error').append(link);
+    }
+  }
+  function detailList(host,rows){
+    host.replaceChildren();for(const [label,value,emphasis] of rows){
+      const row=el('div',emphasis?'emphasis':'');row.append(el('dt','',label),el('dd','',money(value)));host.append(row);
+    }
+  }
+  function table(host,rows){
+    const wrap=el('div','table-wrap'),table=el('table'),head=el('thead'),row=el('tr');
+    ['','Stay & improve','Sell & move'].forEach(t=>{const cell=el('th','',t);cell.scope='col';row.append(cell)});head.append(row);
+    const body=el('tbody');for(const [label,a,b,emphasis] of rows){
+      const r=el('tr',emphasis?'emphasis':'');const labelCell=el('th','',label);labelCell.scope='row';r.append(labelCell,el('td','',money(a)),el('td','',money(b)));body.append(r);
+    }table.append(head,body);wrap.append(table);host.replaceChildren(wrap);
+  }
+  function cashCard(label,p){
+    const c=el('div','cash-card');c.append(el('h4','',label));
+    c.append(el('strong','',money(p.upfront<0?p.cashReleased:p.cashNeeded)));
+    c.append(el('p','',p.upfront<0?'Estimated cash released from sale':'Estimated additional cash needed'));
+    c.append(el('p','',p.shortfall>0?'Shortfall vs. available cash: '+money(p.shortfall):'Separate cash remaining after initial costs: '+money(p.availableAfterUpfront)));
+    return c;
+  }
+  function announce(message){if(message!==lastAnnouncement){setText('announcement',message);lastAnnouncement=message}}
+  function render(){
+    fieldMap.get('downPct').input.disabled=fieldMap.get('downMode').input.value==='proceeds';
+    values=getInput();latest=E.calculate(values);
+    clearErrors(latest.ok?{}:latest.errors);
+    $('result-content').hidden=!latest.ok;$('result-invalid').hidden=latest.ok;
+    $('print').disabled=!latest.ok; $('download').disabled=!latest.ok;
+    if(!latest.ok){announce('Comparison unavailable. Correct highlighted assumptions.');return}
+    const r=latest,s=r.stay,m=r.move,delta=r.monthlyDifference, pos=r.positionDifference;
+    setText('stay-month',money(s.monthly)+'/mo');setText('move-month',money(m.monthly)+'/mo');
+    const max=Math.max(s.monthly,m.monthly,1);$('stay-bar').style.width=(s.monthly/max*100)+'%';$('move-bar').style.width=(m.monthly/max*100)+'%';
+    const same=Math.abs(delta)<0.5;
+    setText('monthly-insight',same?'Estimated initial monthly cash flows are approximately equal.':(delta>0?'Staying and improving':'Selling and moving')+' is '+money(Math.abs(delta))+'/month lower initially. This is not a recommendation.');
+    $('cash-cards').replaceChildren(cashCard('Stay & improve',s),cashCard('Sell & move',m));
+    const warnings=[];
+    if(s.shortfall>0)warnings.push('Stay & improve is short '+money(s.shortfall)+' of the separate cash entered.');
+    if(m.shortfall>0)warnings.push('Sell & move is short '+money(m.shortfall)+' of the separate cash entered.');
+    if(r.netProceeds<0)warnings.push('Estimated sale proceeds are negative; this model assumes the deficit is paid at closing.');
+    if(values.oldMI>0&&values.oldMIMonths===0&&values.balance>0)warnings.push('Current mortgage insurance has a positive amount but zero remaining months; it is excluded.');
+    if(values.newMI>0&&values.newMIMonths===0&&r.newPrincipal>0)warnings.push('New mortgage insurance has a positive amount but zero months; it is excluded.');
+    $('cash-warning').hidden=warnings.length===0;setText('cash-warning',warnings.length?warnings.join(' ')+' Results are hypothetical, not proof of funding or eligibility.':'');
+    detailList($('move-breakdown'),[['Current gross equity',r.grossEquity],['Estimated selling expenses',-r.saleFees],['Net sale proceeds',r.netProceeds,true],['Purchase and transition costs',r.buyTransition],['Planned down payment',r.down],['Estimated new mortgage',r.newPrincipal,true]]);
+    detailList($('reno-breakdown'),[['Total budget including contingency',r.renovationBudget],['Financed amount',r.renoPrincipal],['Other upfront improvement expenses',values.renoOther],['Initial separate cash needed',r.renoCash,true],['Assumed renovation value added',values.renoAddedValue]]);
+    table($('monthly-table'),[['Loan principal & interest',s.loanPayment,m.loanPayment],['Tax, insurance, HOA, maintenance reserve',s.carrying,m.carrying],['Mortgage insurance',s.mi,m.mi],['Initial monthly cash flow',s.monthly,m.monthly,true]]);
+    setText('horizon-title',r.horizonYears+'-year view');
+    table($('horizon-table'),[['Initial cash outflow (signed)',s.upfront,m.upfront],['Recurring cash paid',s.recurring,m.recurring],['Net housing cash paid',s.netCashOutflow,m.netCashOutflow,true],['Loan interest included above',s.interest,m.interest],['Projected home value',s.value,m.value],['Remaining loan debt',s.debt,m.debt],['Projected gross equity',s.equity,m.equity,true],['Cash-adjusted equity',s.financialPosition,m.financialPosition,true]]);
+    setText('position-insight',(Math.abs(pos)<.5?'Modeled cash-adjusted equity is approximately equal.':(pos>0?'Sell & move':'Stay & improve')+' has '+money(Math.abs(pos))+' more cash-adjusted equity under these assumptions.')+' '+(s.shortfall>0||m.shortfall>0?'A cash shortfall must be resolved before treating either path as feasible.':'These are scenario estimates, not investment or affordability advice.'));
+    // Do not announce every numeric keystroke, only validity state.
+    announce('Comparison updated.');
+  }
+  function download(){
+    if(!latest||!latest.ok)return;
+    const r=latest;let lines=['MY NEXT MOVE | THE DODSON HOME TEAM','Move or Improve — illustrative scenario','Calculator version '+E.VERSION,'Educational estimates only. Not a valuation, financing approval, or professional recommendation.','', 'ASSUMPTIONS'];
+    for(const g of E.groups) {
+      lines.push('',g.title.toUpperCase());
+      for(const [key,label] of g.fields){
+        if(key==='downPct'&&values.downMode==='proceeds'){lines.push('Down payment strategy: available proceeds after costs; target percentage not used.');continue}
+        if(key==='downPct')lines.push('Down payment strategy: target percentage.');
+        lines.push(label+': '+values[key].toLocaleString('en-US',{maximumFractionDigits:4}));
+      }
+    }
+    lines.push('','RESULTS','Net sale proceeds: '+money(r.netProceeds),'Estimate of selling costs: '+money(r.saleFees),'Estimated down payment: '+money(r.down),'New mortgage principal: '+money(r.newPrincipal),'Renovation budget with contingency: '+money(r.renovationBudget),'Renovation principal: '+money(r.renoPrincipal));
+    for(const [label,p] of [['Stay & improve',r.stay],['Sell & move',r.move]]){
+      lines.push('',label.toUpperCase(),'Initial monthly housing cash flow: '+money(p.monthly),'Initial cash outflow (negative = cash released): '+money(p.upfront),'Separate cash shortfall: '+money(p.shortfall),'Net housing cash paid over '+r.horizonYears+' years: '+money(p.netCashOutflow),'Projected gross equity: '+money(p.equity),'Cash-adjusted equity: '+money(p.financialPosition));
+    }
+    lines.push('','Monthly difference (move minus stay): '+signed(r.monthlyDifference),'Cash-adjusted equity difference (move minus stay): '+signed(r.positionDifference),'','All loans assumed fixed-rate and fully amortizing. Carrying costs are constant. No qualification, tax consequences, inflation, investment opportunity costs, future selling costs, variable-rate scenarios or unentered costs. Cash-adjusted equity is not net worth or return. Actual values, costs and timing may differ. No information was transmitted.','');
+    const blob=new Blob([lines.join('\n')],{type:'text/plain;charset=utf-8'}),url=URL.createObjectURL(blob),a=el('a');
+    a.href=url;a.download='Move-or-Improve-Scenario.txt';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
+  }
+  form.addEventListener('submit',e=>e.preventDefault());form.addEventListener('input',render);form.addEventListener('change',render);
+  $('reset').addEventListener('click',()=>{for(const [key,{input}] of fieldMap)input.value=E.DEFAULTS[key];render();announce('Illustrative example restored.')});
+  $('print').addEventListener('click',()=>{if(latest?.ok)window.print()});
+  window.addEventListener('beforeprint',()=>{printState=Array.from(document.querySelectorAll('details')).map(d=>[d,d.open]);printState.forEach(([d])=>d.open=true)});
+  window.addEventListener('afterprint',()=>{printState.forEach(([d,open])=>d.open=open);printState=[]});
+  $('download').addEventListener('click',download);
+  if(typeof CONTACT_PATH==='string' && /^\/(?!\/)[^?#]*$/.test(CONTACT_PATH)){
+    const link=el('a','button primary','Request a conversation (optional)');link.href=CONTACT_PATH;
+    $('download').parentElement.append(link);
+  }
+  render();
+})();
+
+</script>
+</body>
+</html>
