@@ -3,14 +3,23 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Best Realtor in Buford, Suwanee & Sugar Hill | The Dodson Home Team</title>
-  <meta name="description" content="Mike & Stacey Dodson of The Dodson Home Team are top real estate agents serving Buford, Suwanee, Sugar Hill, Flowery Branch, Cumming & Gainesville. $69M+ sold since 2021. People before transactions.">
-  
-  <link rel="icon" type="image/png" href="/favicon.png">
-  <link rel="apple-touch-icon" href="/images/logo-primary.png">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/favicon.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <title>Best Realtor in Buford, Suwanee &amp; Sugar Hill | The Dodson Home Team</title>
+  <meta name="description" content="Mike &amp; Stacey Dodson of The Dodson Home Team are top real estate agents serving Buford, Suwanee, Sugar Hill, Flowery Branch, Cumming &amp; Gainesville. $69M+ sold since 2021. People before transactions.">
   <link rel="canonical" href="https://thedodsonhometeam.com/">
+  <meta property="og:title" content="Best Realtor in Buford, Suwanee &amp; Sugar Hill | The Dodson Home Team">
+  <meta property="og:description" content="Mike &amp; Stacey Dodson of The Dodson Home Team are top real estate agents serving Buford, Suwanee, Sugar Hill, Flowery Branch, Cumming &amp; Gainesville. $69M+ sold since 2021. People before transactions.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://thedodsonhometeam.com/">
+  <meta property="og:image" content="https://thedodsonhometeam.com/images/hero-ga1.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Best Realtor in Buford, Suwanee &amp; Sugar Hill | The Dodson Home Team">
+  <meta name="twitter:description" content="Mike &amp; Stacey Dodson of The Dodson Home Team are top real estate agents serving Buford, Suwanee, Sugar Hill, Flowery Branch, Cumming &amp; Gainesville. $69M+ sold since 2021. People before transactions.">
+  <meta name="twitter:image" content="https://thedodsonhometeam.com/images/hero-ga1.jpg">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="/css/styles.css">
   <style>
     .social a { display:inline-block; margin:0 10px; font-size:1.6rem; transition:transform .2s; }
     .social a:hover { transform:scale(1.15); }
@@ -19,8 +28,19 @@
     .social .fa-youtube { color:#FF0000; }
     .social .fa-linkedin { color:#0A66C2; }
     .social .fa-google { color:#4285F4; }
-.hero-video { position:absolute; top:0; left:0; width:100%; height:100%; object-fit:cover; z-index:0; }
-@media (max-width: 768px) { .hero-video { display:none; } }
+    .hero-content { max-width: 520px; margin-left: 6%; }
+    .hero h1 { font-size: 3.6rem; line-height: 1.05; }
+    .btn-group { display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn-group .btn { min-width: 180px; }
+    @media (max-width: 768px) {
+      .hero { min-height: auto !important; }
+      .hero-content { margin-left: 0 !important; padding: 40px 20px 60px !important; max-width: 100% !important; }
+      .hero h1 { font-size: 2.2rem !important; }
+      .hero-content img { height: 36px !important; }
+      .hero .btn { width: 100%; text-align: center; box-sizing: border-box; }
+      .btn-group { flex-direction: column; }
+      .serving-line { margin-top: 28px; font-size: 0.9rem; padding: 0 10px; }
+    }
   </style>
   <script type="application/ld+json">
   {
@@ -36,56 +56,52 @@
       "addressRegion": "GA",
       "addressCountry": "US"
     },
+    "logo": "https://thedodsonhometeam.com/images/logo-primary.png",
     "areaServed": ["Buford", "Suwanee", "Sugar Hill", "Flowery Branch", "Cumming", "Gainesville", "North Georgia"],
-    "url": "https://thedodsonhometeam.com"
+    "url": "https://thedodsonhometeam.com",
+    "sameAs": [
+      "https://www.instagram.com/dodsonhometeam/",
+      "https://www.facebook.com/staceydodsonre",
+      "https://www.linkedin.com/in/michael-w-dodson/",
+      "https://www.linkedin.com/in/stacey-dodson-755b30176/",
+      "https://share.google/lpJ6t8xAKWVKsJvIn"
+    ]
   }
   </script>
-
-<style>
-.hero-content { max-width: 540px; margin-left: 8%; }
-@media (max-width: 768px) {
-  .hero { min-height: auto !important; padding-bottom: 40px; }
-  .hero-content { margin-left: 0 !important; padding: 60px 20px 80px !important; max-width: 100% !important; }
-  .hero h1 { font-size: 2.4rem !important; }
-  .hero-content img { height: 40px !important; }
-  .hero .btn { width: 100%; text-align: center; }
-  .serving-line { position: static !important; margin-top: 32px; }
-}
-</style>
 </head>
 <body>
   <header>
     <div class="container header-inner">
-      <a href="index.html" class="logo"><img src="images/logo-primary.png" alt="The Dodson Home Team"></a>
+      <a href="/" class="logo"><img src="/images/logo-primary.png" alt="The Dodson Home Team"></a>
       <nav id="main-nav">
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="communities/index.html">Areas We Serve</a>
-        <a href="blog/index.html">Blog</a>
-        <a href="contact.html">Contact</a>
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/communities/">Areas We Serve</a>
+        <a href="/blog/">Blog</a>
+        <a href="/contact">Contact</a>
       </nav>
       <button class="menu-toggle" aria-label="Menu" onclick="document.getElementById('main-nav').classList.toggle('open')">☰</button>
-      <a href="contact.html" class="btn btn-outline">Talk to Mike & Stacey</a>
+      <a href="/contact" class="btn btn-outline">Talk to Mike &amp; Stacey</a>
     </div>
   </header>
 
-  <section class="hero" style="background-image: url('images/hero-ga1.jpg'); background-size:cover; background-position:center; min-height:100vh;">
+  <section class="hero" style="background-image: url('/images/hero-ga1.jpg'); background-size:cover; background-position:center; min-height:100vh;">
     <div class="hero-overlay" style="background:linear-gradient(90deg, rgba(0,0,0,0.75) 0%, rgba(0,0,0,0.4) 50%, rgba(0,0,0,0.2) 100%);"></div>
     <div class="container hero-content" style="text-align:left; padding-top:100px; padding-bottom:140px; position:relative; z-index:2;">
-      <img src="images/logo-white.png" alt="The Dodson Home Team" style="height:52px; margin-bottom:6px;">
-      <div style="color:#fff; font-size:0.95rem; letter-spacing:1.5px; margin-bottom:6px;">MIKE & STACEY DODSON</div>
+      <img src="/images/logo-white.png" alt="The Dodson Home Team" style="height:52px; margin-bottom:6px;">
+      <div style="color:#fff; font-size:0.95rem; letter-spacing:1.5px; margin-bottom:6px;">MIKE &amp; STACEY DODSON</div>
       <div style="color:#fff; font-size:0.8rem; letter-spacing:1px; margin-bottom:32px; opacity:0.9;">REALTOR®</div>
       <h1 style="color:#fff; font-size:4.2rem; line-height:1.05; margin-bottom:16px; font-weight:700;">Life First,<br>Real Estate Second.</h1>
       <p style="color:#eee; font-size:1.15rem; margin-bottom:32px; max-width:480px;">Explore your options before you decide to move.</p>
       <div style="display:flex; flex-direction:column; align-items:flex-start; gap:14px;">
-        <a href="tools/move-or-improve/" class="btn" style="padding:18px 36px; font-size:1.15rem;">Try the Move or Improve Simulator</a>
-        <div style="display:flex; gap:12px; flex-wrap:wrap;">
+        <a href="/tools/move-or-improve/" class="btn" style="padding:18px 36px; font-size:1.15rem;">Try the Move or Improve Simulator</a>
+        <div class="btn-group">
           <a href="https://dodsonhometeam.kw.com/search" class="btn btn-outline" target="_blank">Search for Homes</a>
+          <a href="mailto:mikedodson@kw.com,staceydodson@kw.com" class="btn btn-outline">Talk to Mike &amp; Stacey</a>
         </div>
-        <a href="mailto:mikedodson@kw.com,staceydodson@kw.com" class="btn btn-outline">Talk to Mike & Stacey</a>
       </div>
       <div class="serving-line" style="text-align:center; color:#fff; font-size:1rem;">
-        Serving Buford, Suwanee, Sugar Hill, Flowery Branch, Cumming, & Gainesville.<br>
+        Serving Buford, Suwanee, Sugar Hill, Flowery Branch, Cumming, &amp; Gainesville.<br>
         Powered by Keller Williams North Atlanta.
       </div>
     </div>
@@ -93,10 +109,10 @@
 
   <section style="padding:40px 0; background:#fafafa;">
     <div class="container" style="text-align:center;">
-      <h2 style="margin-bottom:8px;">Meet Mike & Stacey</h2>
+      <h2 style="margin-bottom:8px;">Meet Mike &amp; Stacey</h2>
       <p style="margin-bottom:20px; color:#555; max-width:640px; margin-left:auto; margin-right:auto;">Local real estate experts serving Buford, Suwanee, Sugar Hill and North Georgia.</p>
       <div style="position:relative; padding-bottom:56.25%; height:0; max-width:800px; margin:0 auto;">
-        <iframe style="position:absolute; top:0; left:0; width:100%; height:100%;" src="https://www.youtube.com/embed/_vVgYK1c84g" title="Mike & Stacey Dodson - The Dodson Home Team" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        <iframe style="position:absolute; top:0; left:0; width:100%; height:100%;" src="https://www.youtube.com/embed/_vVgYK1c84g" title="Mike &amp; Stacey Dodson - The Dodson Home Team" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
       </div>
     </div>
   </section>
@@ -120,7 +136,7 @@
       <div class="grid-3">
         <div class="card">
           <a href="https://dodsonhometeam.kw.com/property/6008-Bluewater-Boulevard-Gainesville-GA-30506/2127781495572102?kwuid=660360" target="_blank">
-            <img src="images/bluewater.webp" alt="6008 Bluewater Boulevard, Gainesville GA">
+            <img src="/images/bluewater.webp" alt="6008 Bluewater Boulevard, Gainesville GA">
           </a>
           <div class="card-body">
             <h3>$1,200,000</h3>
@@ -134,7 +150,7 @@
         </div>
         <div class="card">
           <a href="https://dodsonhometeam.kw.com/property/6382-Snelling-Mill-Road-Flowery-Branch-GA-30542/2135277210787150?kwuid=660360" target="_blank">
-            <img src="images/snelling.webp" alt="6382 Snelling Mill Road, Flowery Branch GA">
+            <img src="/images/snelling.webp" alt="6382 Snelling Mill Road, Flowery Branch GA">
           </a>
           <div class="card-body">
             <h3>$865,000</h3>
@@ -148,7 +164,7 @@
         </div>
         <div class="card">
           <a href="https://dodsonhometeam.kw.com/property/5520-Brighton-Rose-Lane-Sugar-Hill-GA-30518/2162583596608052?kwuid=660360" target="_blank">
-            <img src="images/brighton.webp" alt="5520 Brighton Rose Lane, Sugar Hill GA">
+            <img src="/images/brighton.webp" alt="5520 Brighton Rose Lane, Sugar Hill GA">
           </a>
           <div class="card-body">
             <h3>$560,000</h3>
@@ -162,7 +178,7 @@
         </div>
         <div class="card">
           <a href="https://dodsonhometeam.kw.com/property/4225-Ruby-Forest-Boulevard-Suwanee-GA-30024/2151293363612208?kwuid=660360" target="_blank">
-            <img src="images/rubyforest.webp" alt="4225 Ruby Forest Boulevard, Suwanee GA">
+            <img src="/images/rubyforest.webp" alt="4225 Ruby Forest Boulevard, Suwanee GA">
           </a>
           <div class="card-body">
             <h3>$525,000</h3>
@@ -176,7 +192,7 @@
         </div>
         <div class="card">
           <a href="https://dodsonhometeam.kw.com/property/1166-Lakeridge-Court-Grayson-GA-30017/2144844625311252?kwuid=660360" target="_blank">
-            <img src="images/lakeridge.webp" alt="1166 Lakeridge Court, Grayson GA">
+            <img src="/images/lakeridge.webp" alt="1166 Lakeridge Court, Grayson GA">
           </a>
           <div class="card-body">
             <h3>$315,000</h3>
@@ -195,30 +211,29 @@
     </div>
   </section>
 
-  
-
   <section style="background:#f8f8f8;">
     <div class="container team-grid">
-      <img src="images/team.jpg" alt="Mike and Stacey Dodson of The Dodson Home Team">
+      <img src="/images/team.jpg" alt="Mike and Stacey Dodson of The Dodson Home Team">
       <div>
-        <h2>How Mike & Stacey Help</h2>
-        <p>Mike & Stacey Dodson of The Dodson Home Team are proud residents of Buford, Georgia. With over 11 years of combined experience, they bring seasoned expertise and personalized guidance to buyers, sellers, and investors across Northeast Georgia.</p>
+        <h2>How Mike &amp; Stacey Help</h2>
+        <p>Mike &amp; Stacey Dodson of The Dodson Home Team are proud residents of Buford, Georgia. With over 11 years of combined experience, they bring seasoned expertise and personalized guidance to buyers, sellers, and investors across Northeast Georgia.</p>
         <p style="margin-top:16px;">They specialize in navigating the complexities of residential real estate with insight, care, and professionalism. Their dedication has earned them recognition as a top-producing team within one of the largest Keller Williams offices in the world.</p>
-        <a href="about.html" class="btn" style="margin-top:20px;">Meet the Team</a>
+        <a href="/about" class="btn" style="margin-top:20px;">Meet the Team</a>
       </div>
     </div>
   </section>
 
+  <section>
     <div class="container">
       <h2>Areas We Serve</h2>
       <p class="section-sub">Primary communities across North Georgia</p>
       <div class="areas">
-        <a href="communities/buford.html" class="area-card">Buford</a>
-        <a href="communities/suwanee.html" class="area-card">Suwanee</a>
-        <a href="communities/sugar-hill.html" class="area-card">Sugar Hill</a>
-        <a href="communities/flowery-branch.html" class="area-card">Flowery Branch</a>
-        <a href="communities/cumming.html" class="area-card">Cumming</a>
-        <a href="communities/gainesville.html" class="area-card">Gainesville</a>
+        <a href="/communities/buford" class="area-card">Buford</a>
+        <a href="/communities/suwanee" class="area-card">Suwanee</a>
+        <a href="/communities/sugar-hill" class="area-card">Sugar Hill</a>
+        <a href="/communities/flowery-branch" class="area-card">Flowery Branch</a>
+        <a href="/communities/cumming" class="area-card">Cumming</a>
+        <a href="/communities/gainesville" class="area-card">Gainesville</a>
       </div>
     </div>
   </section>
@@ -227,7 +242,7 @@
     <div class="container">
       <h2>Ready to talk about your next home?</h2>
       <p style="margin:16px 0 28px;">Mike and Stacey are here to help buyers and sellers across North Georgia.</p>
-      <a href="contact.html" class="btn">Talk to Our Team</a>
+      <a href="/contact" class="btn">Talk to Our Team</a>
     </div>
   </section>
 
@@ -236,7 +251,7 @@
       <div class="footer-grid">
         <div>
           <strong>The Dodson Home Team</strong><br>
-          Mike Dodson (GA #405886) & Stacey Dodson (GA #394560)<br>
+          Mike Dodson (GA #405886) &amp; Stacey Dodson (GA #394560)<br>
           Affiliated with Keller Williams North Atlanta<br>
           925 North Point Pkwy #200, Alpharetta, GA 30005<br>
           Office: (770) 663-7291<br>
@@ -246,15 +261,15 @@
         </div>
         <div>
           <strong>Quick Links</strong><br>
-          <a href="about.html">About</a><br>
-          <a href="communities/index.html">Areas We Serve</a><br>
-          <a href="blog/index.html">Blog</a><br>
-          <a href="contact.html">Contact</a>
+          <a href="/about">About</a><br>
+          <a href="/communities/">Areas We Serve</a><br>
+          <a href="/blog/">Blog</a><br>
+          <a href="/contact">Contact</a>
         </div>
         <div>
           <strong>Legal</strong><br>
-          <a href="privacy.html">Privacy Policy</a><br>
-          <a href="terms.html">Terms of Use</a><br>
+          <a href="/privacy">Privacy Policy</a><br>
+          <a href="/terms">Terms of Use</a><br>
           Fair Housing
         </div>
       </div>
@@ -267,9 +282,10 @@
         <a href="https://www.instagram.com/its__just__jack/" target="_blank" aria-label="Jack Instagram"><i class="fab fa-instagram"></i></a>
         <a href="https://www.google.com/search?q=dodson+home+team.#mpd=~18339797853261619516/customers/reviews" target="_blank" aria-label="Google Reviews"><i class="fab fa-google"></i></a>
       </div>
-      <div style="margin-top:16px; display:flex; gap:12px; align-items:center;">
-        <img src="images/kw-north-atlanta.png" alt="Keller Williams North Atlanta" style="height:40px; margin-right:12px;"> <img src="images/realtor-white.png" alt="REALTOR®" style="height:48px;">
-        <img src="images/equal-housing.png" alt="Equal Housing Opportunity" style="height:48px;">
+      <div style="margin-top:16px; display:flex; gap:12px; align-items:center; flex-wrap:wrap;">
+        <img src="/images/kw-north-atlanta.png" alt="Keller Williams North Atlanta" style="height:40px; margin-right:12px;">
+        <img src="/images/realtor-white.png" alt="REALTOR®" style="height:48px;">
+        <img src="/images/equal-housing.png" alt="Equal Housing Opportunity" style="height:48px;">
       </div>
       <p style="margin-top:20px; font-size:0.8rem;">© 2026 The Dodson Home Team. All rights reserved.</p>
     </div>
