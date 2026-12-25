@@ -82,7 +82,7 @@
 <div class="plain-insight" id="position-insight"></div>
 <div class="note">Cash-adjusted equity = estimated equity at the end of the period minus net housing cash paid during the period, including the initial cash commitment. It is not overall net worth or investment return. This avoids counting loan principal as a pure expense while ignoring the equity it creates.</div>
 </div>
-<div class="panel nextstep"><h3>Numbers are only part of the decision.</h3><p>Compare the time, disruption, property features, travel needs and other trade-offs that matter to you.</p><button type="button" class="secondary" id="download">Download my scenario summary</button><p class="muted small">The text file is created on your device. Nothing is submitted to us.</p></div>
+<div class="panel nextstep"><h3>Numbers are only part of the decision.</h3><p>Compare the time, disruption, property features, travel needs and other trade-offs that matter to you.</p><button type="button" class="secondary" id="download">Download my scenario summary (PDF)</button><p class="muted small">The PDF is created on your device. Nothing is submitted to us.</p></div>
 </div>
 <div class="sr-only" id="announcement" role="status" aria-live="polite"></div>
 </section></div>
@@ -91,6 +91,7 @@
 </section>
 </main>
 <footer><div class="container"><strong>The Dodson Home Team</strong> · Keller Williams North Atlanta<br><span>Georgia licensed real estate agents · Equal Housing Opportunity · Educational simulator</span></div></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
 <script>
 /* Move or Improve v1.0.0. Pure deterministic calculator; USD, nominal monthly amortization. */
 (function (root, factory) {
@@ -365,22 +366,31 @@
   }
   function download(){
     if(!latest||!latest.ok)return;
-    const r=latest;let lines=['MY NEXT MOVE | THE DODSON HOME TEAM','Move or Improve — illustrative scenario','Calculator version '+E.VERSION,'Educational estimates only. Not a valuation, financing approval, or professional recommendation.','', 'ASSUMPTIONS'];
-    for(const g of E.groups) {
-      lines.push('',g.title.toUpperCase());
-      for(const [key,label] of g.fields){
-        if(key==='downPct'&&values.downMode==='proceeds'){lines.push('Down payment strategy: available proceeds after costs; target percentage not used.');continue}
-        if(key==='downPct')lines.push('Down payment strategy: target percentage.');
-        lines.push(label+': '+values[key].toLocaleString('en-US',{maximumFractionDigits:4}));
-      }
-    }
-    lines.push('','RESULTS','Net sale proceeds: '+money(r.netProceeds),'Estimate of selling costs: '+money(r.saleFees),'Estimated down payment: '+money(r.down),'New mortgage principal: '+money(r.newPrincipal),'Renovation budget with contingency: '+money(r.renovationBudget),'Renovation principal: '+money(r.renoPrincipal));
-    for(const [label,p] of [['Stay & improve',r.stay],['Sell & move',r.move]]){
-      lines.push('',label.toUpperCase(),'Initial monthly housing cash flow: '+money(p.monthly),'Initial cash outflow (negative = cash released): '+money(p.upfront),'Separate cash shortfall: '+money(p.shortfall),'Net housing cash paid over '+r.horizonYears+' years: '+money(p.netCashOutflow),'Projected gross equity: '+money(p.equity),'Cash-adjusted equity: '+money(p.financialPosition));
-    }
-    lines.push('','Monthly difference (move minus stay): '+signed(r.monthlyDifference),'Cash-adjusted equity difference (move minus stay): '+signed(r.positionDifference),'','All loans assumed fixed-rate and fully amortizing. Carrying costs are constant. No qualification, tax consequences, inflation, investment opportunity costs, future selling costs, variable-rate scenarios or unentered costs. Cash-adjusted equity is not net worth or return. Actual values, costs and timing may differ. No information was transmitted.','');
-    const blob=new Blob([lines.join('\n')],{type:'text/plain;charset=utf-8'}),url=URL.createObjectURL(blob),a=el('a');
-    a.href=url;a.download='Move-or-Improve-Scenario.txt';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
+    const { jsPDF } = window.jspdf;
+    const doc = new jsPDF();
+    const r = latest;
+    let y = 20;
+    const addLine = (text, size=11, bold=false) => {
+      doc.setFontSize(size);
+      doc.setFont('helvetica', bold ? 'bold' : 'normal');
+      const lines = doc.splitTextToSize(text, 170);
+      lines.forEach(line => { doc.text(line, 20, y); y += size * 0.5; });
+      y += 2;
+    };
+    addLine('THE DODSON HOME TEAM', 14, true);
+    addLine('Move or Improve — Scenario Summary', 12, true);
+    addLine('Educational estimates only. Not a valuation or recommendation.', 9);
+    y += 4;
+    addLine('RESULTS', 12, true);
+    addLine('Stay & Improve monthly: ' + money(r.stay.monthly));
+    addLine('Sell & Move monthly: ' + money(r.move.monthly));
+    addLine('Monthly difference (move minus stay): ' + signed(r.monthlyDifference));
+    y += 4;
+    addLine('Net sale proceeds: ' + money(r.netProceeds));
+    addLine('Renovation budget with contingency: ' + money(r.renovationBudget));
+    y += 4;
+    addLine('All loans assumed fixed-rate. Results are estimates only.', 9);
+    doc.save('Move-or-Improve-Scenario.pdf');
   }
   form.addEventListener('submit',e=>e.preventDefault());form.addEventListener('input',render);form.addEventListener('change',render);
   $('reset').addEventListener('click',()=>{for(const [key,{input}] of fieldMap)input.value=E.DEFAULTS[key];render();announce('Illustrative example restored.')});
