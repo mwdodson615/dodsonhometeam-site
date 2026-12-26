@@ -57,6 +57,14 @@ h2 { font-size: 2.2rem; margin-bottom: 12px; }
 .blog-card p { color: var(--medium); margin-bottom: 20px; }
 .nearby-communities { margin-top: 48px; }
 .nearby-communities .areas { margin-top: 20px; }
+.page-photo { margin: 16px 0 8px; }
+.page-photo img, .photo-grid img { width: 100%; height: auto; border-radius: 8px; }
+.page-photo figcaption, .photo-grid figcaption { font-size: 0.9rem; color: #666; margin-top: 8px; }
+.photo-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 16px 0 8px; }
+.photo-grid figure { margin: 0; }
+@media (max-width: 768px) {
+  .photo-grid { grid-template-columns: 1fr; }
+}
 
 /* Team */
 .team-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; }
@@ -72,6 +80,8 @@ textarea { min-height: 120px; }
 /* Footer */
 footer { background: var(--dark); color: #ccc; padding: 50px 0 30px; font-size: 0.9rem; }
 footer a { color: #ccc; }
+footer .broker-compliance { margin-top: 24px; padding-top: 16px; border-top: 1px solid #444; font-size: 0.85rem; line-height: 1.6; }
+footer .broker-disclaimer { margin-top: 12px; font-size: 0.8rem; color: #aaa; }
 .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 40px; margin-bottom: 30px; }
 .social { display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; margin-top: 24px; }
 .social a { display: flex; flex-direction: column; align-items: center; font-size: 0.75rem; color: #333; text-decoration: none; min-width: 70px; margin-right: 0; }
