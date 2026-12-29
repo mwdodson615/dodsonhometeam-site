@@ -74,6 +74,11 @@ h2 { font-size: 2.4rem; margin-bottom: 16px; font-weight: 700; letter-spacing: -
 .fact-table th, .fact-table td { border: 1px solid #e5e5e5; padding: 10px 12px; text-align: left; vertical-align: top; }
 .fact-table th { background: var(--light); font-weight: 600; }
 .fact-table tbody tr:nth-child(even) { background: #fafafa; }
+.cta-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+@media (max-width: 768px) {
+  .fact-table { font-size: 0.85rem; }
+  .fact-table th, .fact-table td { padding: 8px 6px; }
+}
 .photo-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 16px 0 8px; }
 .photo-grid figure { margin: 0; }
 @media (max-width: 768px) {
