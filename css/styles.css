@@ -65,13 +65,31 @@ h2 { font-size: 2.4rem; margin-bottom: 16px; font-weight: 700; letter-spacing: -
 .blog-card p { color: var(--medium); margin-bottom: 20px; }
 .nearby-communities { margin-top: 48px; }
 .nearby-communities .areas { margin-top: 20px; }
+.local-callout { margin: 40px 0 8px; padding: 20px 22px; background: var(--light); border: 1px solid #eee; border-left: 4px solid var(--kw-red); border-radius: 6px; }
+.local-callout h2 { font-size: 1.25rem; margin-bottom: 10px; line-height: 1.35; }
+.local-callout p { margin-bottom: 10px; }
+.local-callout p:last-child { margin-bottom: 0; }
+.local-callout a { text-decoration: underline; }
 .page-photo { margin: 16px 0 8px; }
 .page-photo img, .photo-grid img { width: 100%; height: auto; border-radius: 8px; }
 .page-photo figcaption, .photo-grid figcaption { font-size: 0.9rem; color: #666; margin-top: 8px; }
+.table-wrap { overflow-x: auto; margin-top: 20px; }
+.fact-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.fact-table caption { text-align: left; font-weight: 600; margin-bottom: 8px; color: var(--medium); }
+.fact-table th, .fact-table td { border: 1px solid #e5e5e5; padding: 10px 12px; text-align: left; vertical-align: top; }
+.fact-table th { background: var(--light); font-weight: 600; }
+.fact-table tbody tr:nth-child(even) { background: #fafafa; }
+.cta-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+@media (max-width: 768px) {
+  .fact-table { font-size: 0.85rem; }
+  .fact-table th, .fact-table td { padding: 8px 6px; }
+}
 .photo-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 16px 0 8px; }
 .photo-grid figure { margin: 0; }
 @media (max-width: 768px) {
   .photo-grid { grid-template-columns: 1fr; }
+  .local-callout { margin-top: 32px; padding: 16px 16px 16px 14px; }
+  .local-callout h2 { font-size: 1.15rem; }
 }
 
 /* Team */
