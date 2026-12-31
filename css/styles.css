@@ -220,6 +220,7 @@ h1, h2, h3 {
   to { transform: scale(1.05); }
 }
 .hero-home .hero-poster { animation: heroKenBurns 20s ease-in-out infinite alternate; }
+.hero-home .hero-media.is-playing .hero-poster { animation: none; opacity: 0; }
 @media (prefers-reduced-motion: reduce) {
   .hero-home .hero-poster { animation: none; }
   .hero-home .hero-video { display: none; }
@@ -244,3 +245,4 @@ h1, h2, h3 {
   .community-video .community-poster { display: block; }
 }
 .community-video .community-poster { display: none; }
+.community-video.is-playing .community-poster { display: none; }
