@@ -66,12 +66,103 @@
     "logo": "https://thedodsonhometeam.com/images/logo-primary.png",
     "areaServed": ["Buford", "Suwanee", "Sugar Hill", "Flowery Branch", "Cumming", "Gainesville", "North Georgia"],
     "url": "https://thedodsonhometeam.com",
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Friday"],
+        "opens": "08:00",
+        "closes": "20:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Thursday",
+        "opens": "09:00",
+        "closes": "20:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Saturday",
+        "opens": "09:00",
+        "closes": "17:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Sunday",
+        "opens": "12:00",
+        "closes": "18:00"
+      }
+    ],
     "sameAs": [
       "https://www.instagram.com/dodsonhometeam/",
       "https://www.facebook.com/staceydodsonre",
       "https://www.linkedin.com/in/michael-w-dodson/",
       "https://www.linkedin.com/in/stacey-dodson-755b30176/",
       "https://share.google/lpJ6t8xAKWVKsJvIn"
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    "name": "Aerial view of Lake Lanier, North Georgia",
+    "description": "A 14-second aerial glide over Lake Lanier in North Georgia.",
+    "thumbnailUrl": "https://thedodsonhometeam.com/images/lake-lanier-aerial-hero-poster.webp",
+    "contentUrl": "https://thedodsonhometeam.com/images/lake-lanier-aerial-hero.mp4",
+    "uploadDate": "2026-12-30",
+    "duration": "PT14S"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "The Dodson Home Team",
+    "url": "https://thedodsonhometeam.com/",
+    "description": "Mike & Stacey Dodson of The Dodson Home Team help buyers and sellers in Buford, Suwanee, Sugar Hill, Flowery Branch, Cumming, and Gainesville, Georgia.",
+    "publisher": {
+      "@type": "RealEstateAgent",
+      "name": "The Dodson Home Team"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What areas do Mike & Stacey Dodson and The Dodson Home Team serve?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The Dodson Home Team serves buyers and sellers in Buford, Suwanee, Sugar Hill, Flowery Branch, Cumming, Gainesville, and surrounding North Georgia communities."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Who are Mike and Stacey Dodson?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Mike Dodson and Stacey Dodson are local real estate agents and the leaders of The Dodson Home Team, affiliated with Keller Williams North Atlanta. They live in Buford and help clients across North Georgia."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How can I contact The Dodson Home Team?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "You can reach Mike Dodson at (770) 715-6735 or mikedodson@kw.com, and Stacey Dodson at (770) 714-5936 or staceydodson@kw.com. You can also use the contact form on this website."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you help both buyers and sellers?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. The Dodson Home Team works with home buyers and sellers in Buford, Suwanee, Sugar Hill, Flowery Branch, Cumming, Gainesville, and the surrounding North Georgia area."
+        }
+      }
     ]
   }
   </script>
@@ -92,8 +183,15 @@
     </div>
   </header>
 
-  <section class="hero" style="background-image: url('/images/hero-ga1.webp'); background-size:cover; background-position:center; min-height:100vh;">
-    <div class="hero-overlay" style="background:linear-gradient(90deg, rgba(0,0,0,0.75) 0%, rgba(0,0,0,0.4) 50%, rgba(0,0,0,0.2) 100%);"></div>
+  <section class="hero hero-home">
+    <div class="hero-media" aria-hidden="true">
+      <img class="hero-poster" src="/images/lake-lanier-aerial-hero-poster.webp" alt="" width="1920" height="1080" fetchpriority="high">
+      <video class="hero-video" autoplay muted loop playsinline webkit-playsinline preload="metadata" poster="/images/lake-lanier-aerial-hero-poster.webp">
+        <source src="/images/lake-lanier-aerial-hero.mp4" type="video/mp4">
+        <source src="/images/lake-lanier-aerial-hero.webm" type="video/webm">
+      </video>
+    </div>
+    <div class="hero-overlay"></div>
     <div class="container hero-content" style="text-align:left; padding-top:100px; padding-bottom:140px; position:relative; z-index:2;">
       <img class="hero-white-logo" src="/images/logo-white.png" alt="The Dodson Home Team" style="height:52px; margin-bottom:6px;">
       <div style="color:#fff; font-size:1rem; font-weight:500; margin-bottom:4px; letter-spacing:0.5px;">Mike &amp; Stacey Dodson</div>
@@ -275,6 +373,28 @@
     </div>
   </section>
 
+  <section class="faq-section" id="faq">
+    <div class="container" style="max-width:800px;">
+      <h2 style="text-align:center; margin-bottom:32px;">Frequently Asked Questions</h2>
+      <div class="faq-item">
+        <h3>What areas do Mike &amp; Stacey Dodson and The Dodson Home Team serve?</h3>
+        <p>The Dodson Home Team serves buyers and sellers in Buford, Suwanee, Sugar Hill, Flowery Branch, Cumming, Gainesville, and surrounding North Georgia communities.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Who are Mike and Stacey Dodson?</h3>
+        <p>Mike Dodson and Stacey Dodson are local real estate agents and the leaders of The Dodson Home Team, affiliated with Keller Williams North Atlanta. They live in Buford and help clients across North Georgia.</p>
+      </div>
+      <div class="faq-item">
+        <h3>How can I contact The Dodson Home Team?</h3>
+        <p>You can reach Mike Dodson at (770) 715-6735 or mikedodson@kw.com, and Stacey Dodson at (770) 714-5936 or staceydodson@kw.com. You can also use the contact form on this website.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Do you help both buyers and sellers?</h3>
+        <p>Yes. The Dodson Home Team works with home buyers and sellers in Buford, Suwanee, Sugar Hill, Flowery Branch, Cumming, Gainesville, and the surrounding North Georgia area.</p>
+      </div>
+    </div>
+  </section>
+
   <footer>
     <div class="container">
       <div class="footer-grid">
@@ -329,6 +449,7 @@
       </p>
     </div>
   </footer>
+<script src="/js/hero-video.js" defer></script>
 <script src="/js/cookie-consent.js" defer></script>
 </body>
 </html>

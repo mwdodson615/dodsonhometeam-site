@@ -33,6 +33,15 @@
         "description": "Local real estate experts serving buyers and sellers in Buford, Georgia"
       },
       {
+        "@type": "VideoObject",
+        "name": "Aerial view of the Buford Community Center",
+        "description": "A 12-second drone orbit around the Buford Community Center, its amphitheater, and the brick plaza in Buford, Georgia.",
+        "thumbnailUrl": "https://thedodsonhometeam.com/images/buford/buford-ga-community-center-aerial-poster.webp",
+        "contentUrl": "https://thedodsonhometeam.com/images/buford/buford-ga-community-center-aerial.mp4",
+        "uploadDate": "2026-12-30",
+        "duration": "PT12S"
+      },
+      {
         "@type": "BreadcrumbList",
         "itemListElement": [
           {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://thedodsonhometeam.com/"},
@@ -60,7 +69,7 @@
     </div>
   </header>
 
-  <section class="hero" style="height:50vh; min-height:400px; background-image:url('/images/buford/water-tower.webp');">
+  <section class="hero" style="height:50vh; min-height:400px; background-image:url('/images/buford/community-center.webp');" role="img" aria-label="Buford Community Center and Theatre with brick plaza and parking lot">
     <div class="hero-overlay"></div>
     <div class="container hero-content">
       <h1>Living in Buford, GA</h1>
@@ -70,9 +79,21 @@
 
   <section>
     <div class="container" style="max-width:900px;">
-      <h2>Discover Living in Buford, Georgia</h2>
-      <p>Lunch on Main Street, an afternoon on Lake Lanier, and a look at the neighborhoods in between. Get to know Buford with the Dodson Home Team.</p>
-      <p style="margin-top:16px;">Located in Northeast Georgia across portions of Gwinnett and Hall counties, Buford offers a unique combination of small-town charm, historic character, beautiful residential communities, local dining, shopping, and outdoor recreation. Access to I-85, I-985, and GA 20 makes it convenient for commuting while still feeling like a hometown.</p>
+      <div class="community-split">
+        <div>
+          <h2>Discover Living in Buford, Georgia</h2>
+          <p>Lunch on Main Street, an afternoon on Lake Lanier, and a look at the neighborhoods in between. Get to know Buford with the Dodson Home Team.</p>
+          <p style="margin-top:16px;">Located in Northeast Georgia across portions of Gwinnett and Hall counties, Buford offers a unique combination of small-town charm, historic character, beautiful residential communities, local dining, shopping, and outdoor recreation. Access to I-85, I-985, and GA 20 makes it convenient for commuting while still feeling like a hometown.</p>
+          <p style="margin-top:16px;">The Buford Community Center and its plaza sit just off downtown, with an outdoor amphitheater beside the brick building.</p>
+        </div>
+        <figure class="community-video">
+          <video muted autoplay loop playsinline webkit-playsinline preload="metadata" poster="/images/buford/buford-ga-community-center-aerial-poster.webp" width="720" height="1280">
+            <source src="/images/buford/buford-ga-community-center-aerial.mp4" type="video/mp4">
+          </video>
+          <img class="community-poster" src="/images/buford/buford-ga-community-center-aerial-poster.webp" alt="Aerial view of the Buford Community Center, amphitheater, and brick plaza" width="720" height="1280">
+          <figcaption>Aerial view of the Buford Community Center, amphitheater, and plaza.</figcaption>
+        </figure>
+      </div>
       <figure class="page-photo">
         <img src="/images/community/buford-main.jpg" alt="Historic Main Street in Buford, Georgia" width="1280" height="960" loading="lazy">
         <figcaption>Historic Main Street, Buford, Georgia. Photo: Wikimedia Commons / CC BY-SA.</figcaption>
@@ -104,7 +125,27 @@
       </ul>
 
       <h2 style="margin-top:48px;">Phillip Beard Stadium</h2>
+      <figure class="page-photo">
+        <img src="/images/buford/stadium-field-topdown.webp" alt="Overhead view of Phillip Beard Stadium field with BUFORD and WOLVES end zones and Dexter Wood Field markings" width="1600" height="1200" loading="lazy">
+        <figcaption>Phillip Beard Stadium and Dexter Wood Field at Buford High School.</figcaption>
+      </figure>
       <p>Buford High School opened Phillip Beard Stadium in 2025. The $62 million facility seats about 10,000 and includes 15 luxury suites, a large double-sided video board, and a field house. It is named for longtime city and school board leader Phillip Beard, with the playing surface named Dexter Wood Field after a former championship coach. The stadium is owned by the City of Buford and has become a focal point for Friday night football and community events.</p>
+
+      <h2 style="margin-top:48px;">Buford Landmarks</h2>
+      <div class="photo-gallery">
+        <figure>
+          <img src="/images/buford/city-hall.webp" alt="Aerial view of Buford City Hall, a brick building with white columns and a cupola" width="1600" height="1200" loading="lazy">
+          <figcaption>Buford City Hall.</figcaption>
+        </figure>
+        <figure>
+          <img src="/images/buford/welcome-sign.webp" alt="Welcome to Historic Buford, Georgia sign reading Inc. 1872 beside a brick downtown sidewalk" width="1200" height="900" loading="lazy">
+          <figcaption>Welcome to Historic Buford sign downtown.</figcaption>
+        </figure>
+        <figure>
+          <img src="/images/buford/historic-mural.webp" alt="Historic Buford mural of an early downtown street painted on a red brick wall" width="1200" height="900" loading="lazy">
+          <figcaption>Historic Buford mural on a downtown brick wall.</figcaption>
+        </figure>
+      </div>
 
       <h2 style="margin-top:48px;">Top 10 Things to Know Before Moving to Buford</h2>
       <ol style="margin-left:20px; line-height:1.8;">
@@ -210,6 +251,7 @@
       </p>
     </div>
   </footer>
+<script src="/js/hero-video.js" defer></script>
 <script src="/js/cookie-consent.js" defer></script>
 </body>
 </html>

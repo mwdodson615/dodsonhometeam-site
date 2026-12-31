@@ -197,3 +197,52 @@ h1, h2, h3 {
   color: var(--medium); 
   margin-top: 4px; 
 }
+
+/* Community photo gallery and homepage FAQ */
+.photo-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin: 24px 0; }
+.photo-gallery figure { margin: 0; }
+.photo-gallery img { width: 100%; height: auto; border-radius: 8px; }
+.photo-gallery figcaption { font-size: 0.9rem; color: #666; margin-top: 8px; }
+.faq-section { padding: 60px 0; background: #fafafa; }
+.faq-item { margin-bottom: 24px; }
+.faq-item h3 { font-size: 1.15rem; margin-bottom: 8px; }
+
+/* Homepage Lake Lanier hero video */
+.hero-home { min-height: 100vh; overflow: hidden; background: #000; }
+.hero-home .hero-media { position: absolute; inset: 0; overflow: hidden; }
+.hero-home .hero-poster,
+.hero-home .hero-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.hero-home .hero-video { z-index: 1; }
+.hero-home .hero-overlay { background: linear-gradient(90deg, rgba(0,0,0,0.72) 0%, rgba(0,0,0,0.42) 48%, rgba(0,0,0,0.22) 100%); z-index: 2; }
+.hero-home .hero-content { z-index: 3; }
+@keyframes heroKenBurns {
+  from { transform: scale(1); }
+  to { transform: scale(1.05); }
+}
+.hero-home .hero-poster { animation: heroKenBurns 20s ease-in-out infinite alternate; }
+.hero-home .hero-media.is-playing .hero-poster { animation: none; opacity: 0; }
+@media (prefers-reduced-motion: reduce) {
+  .hero-home .hero-poster { animation: none; }
+  .hero-home .hero-video { display: none; }
+}
+
+.hours-block { margin: 8px 0 28px; max-width: 600px; }
+.hours-block h2 { font-size: 1.4rem; margin-bottom: 8px; }
+.hours-block ul { margin-left: 20px; line-height: 1.7; }
+
+/* Community split intro and vertical drone video */
+.community-split { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 32px; align-items: center; margin: 8px 0 32px; }
+.community-video { margin: 0; }
+.community-video video,
+.community-video img { width: 100%; height: auto; border-radius: 8px; background: #111; }
+.community-video figcaption { font-size: 0.9rem; color: #666; margin-top: 8px; }
+@media (max-width: 768px) {
+  .community-split { grid-template-columns: 1fr; }
+  .community-video { order: -1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .community-video video { display: none; }
+  .community-video .community-poster { display: block; }
+}
+.community-video .community-poster { display: none; }
+.community-video.is-playing .community-poster { display: none; }
