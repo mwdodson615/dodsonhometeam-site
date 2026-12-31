@@ -246,3 +246,32 @@ h1, h2, h3 {
 }
 .community-video .community-poster { display: none; }
 .community-video.is-playing .community-poster { display: none; }
+
+/* Outdoor recreation and hiking trail lists */
+.outdoor-recreation { margin-top: 48px; }
+.outdoor-recreation h2 { margin-bottom: 12px; }
+.trail-intro { margin-bottom: 14px; }
+.trail-answer { margin-bottom: 22px; color: var(--medium); }
+.trail-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+.trail-item { background: var(--white); border: 1px solid #eee; border-left: 4px solid var(--kw-red); border-radius: 6px; padding: 16px 18px; }
+.trail-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 16px; }
+.trail-name { font-weight: 600; color: var(--dark); }
+.trail-name:hover { color: var(--kw-red); }
+.trail-meta { display: flex; flex-wrap: wrap; gap: 6px; }
+.trail-rating,
+.trail-difficulty,
+.trail-length { font-size: 0.8rem; font-weight: 600; letter-spacing: 0.02em; padding: 3px 9px; border-radius: 999px; background: var(--light); color: var(--medium); line-height: 1.4; }
+.trail-rating { color: var(--kw-red); background: #fdf2f4; }
+.trail-desc { margin-top: 8px; color: var(--medium); }
+.trail-source { margin-top: 14px; font-size: 0.85rem; color: #666; }
+@media (max-width: 768px) {
+  .outdoor-recreation { margin-top: 40px; }
+  .trail-item { padding: 14px 14px 14px 12px; }
+  .trail-head { flex-direction: column; align-items: flex-start; }
+}
+.photo-credit { color: #888; font-size: 0.85em; }
+.local-businesses { margin-top: 28px; }
+.local-businesses h3 { font-size: 1.2rem; margin-bottom: 8px; }
+.community-video-portrait { max-width: 320px; margin: 16px auto; }
+.community-video-landscape { margin: 16px 0 8px; }
+.holiday-market-split { margin-top: 8px; }
