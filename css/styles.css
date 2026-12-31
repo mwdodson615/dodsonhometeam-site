@@ -179,3 +179,12 @@ h1, h2, h3 {
   color: var(--medium); 
   margin-top: 4px; 
 }
+
+/* Community photo gallery and homepage FAQ */
+.photo-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin: 24px 0; }
+.photo-gallery figure { margin: 0; }
+.photo-gallery img { width: 100%; height: auto; border-radius: 8px; }
+.photo-gallery figcaption { font-size: 0.9rem; color: #666; margin-top: 8px; }
+.faq-section { padding: 60px 0; background: #fafafa; }
+.faq-item { margin-bottom: 24px; }
+.faq-item h3 { font-size: 1.15rem; margin-bottom: 8px; }
