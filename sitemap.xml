@@ -71,6 +71,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://thedodsonhometeam.com/blog/buford-2027-whats-coming</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://thedodsonhometeam.com/tools/move-or-improve/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
