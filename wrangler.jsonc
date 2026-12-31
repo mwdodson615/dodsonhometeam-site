@@ -1,8 +1,26 @@
 {
   "name": "dodson-home-team",
+  "main": "worker.js",
   "compatibility_date": "2026-12-21",
   "assets": {
-    "directory": "."
+    "directory": ".",
+    "binding": "ASSETS",
+    // Only media paths enter the Worker. Pages, redirects, and other files
+    // stay on the existing Static Assets path.
+    "run_worker_first": [
+      "/*.mp4",
+      "/*.webm",
+      "/*.mov",
+      "/*.m4a",
+      "/*/*.mp4",
+      "/*/*.webm",
+      "/*/*.mov",
+      "/*/*.m4a",
+      "/*/*/*.mp4",
+      "/*/*/*.webm",
+      "/*/*/*.mov",
+      "/*/*/*.m4a"
+    ]
   },
   "previews": {}
 }

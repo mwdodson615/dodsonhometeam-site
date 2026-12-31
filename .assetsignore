@@ -7,3 +7,4 @@ wrangler.jsonc
 wrangler.json
 wrangler.toml
 .assetsignore
+worker.js
